@@ -1,0 +1,23 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DentalClinic
+{
+    internal class MyGlobal
+    {
+        public static int GlobalUserId { get; private set; }
+        public static int GlobalUserRole { get; private set; }
+        public static void SetGlobalUserID(int UserID)
+        {
+            GlobalUserId = UserID;
+        }
+        
+        public static void SetGlobalUserRole(int UserID)
+        {
+            GlobalUserRole = UserID;
+        }
+    }
+}
